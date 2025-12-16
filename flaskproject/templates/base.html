@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Тетрадь смерти — персонажи</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Можно добавить Bootstrap с CDN при желании [web:16] -->
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #111; color: #fff; padding: 10px 20px; }
+        main { padding: 20px; }
+        .btn {
+            display: inline-block;
+            margin: 5px 0;
+            padding: 8px 12px;
+            background: #222;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .btn:hover { background: #444; }
+        a { color: #3366cc; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Тетрадь смерти</h1>
+</header>
+<main>
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>

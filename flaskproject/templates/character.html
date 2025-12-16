@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+<a href="{{ url_for('index') }}">&larr; Назад к описанию аниме</a>
+
+<h2>{{ character.name }}</h2>
+<p>{{ character.role }}</p>
+
+<a class="btn" href="{{ url_for('index') }}">К списку персонажей</a>
+{% endblock %}

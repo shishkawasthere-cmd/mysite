@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>О аниме</h2>
+<p>
+    «Тетрадь смерти» — японская манга и аниме в жанре мистического детектива
+    про школьника, который получает тетрадь, позволяющую убивать людей, зная их имя и лицо.[web:2]
+</p>
+
+<h3>Персонажи</h3>
+<p>Нажми на кнопку, чтобы открыть страницу персонажа:</p>
+
+<ul>
+    <li><a class="btn" href="{{ url_for('character_page', code='light') }}">Лайт Ягами</a></li>
+    <li><a class="btn" href="{{ url_for('character_page', code='l') }}">L (Эл)</a></li>
+    <li><a class="btn" href="{{ url_for('character_page', code='misa') }}">Миса Аманэ</a></li>
+</ul>
+{% endblock %}
